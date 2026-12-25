@@ -46,6 +46,8 @@ That's it — MLB YT is on your desktop, and **it updates itself** from now on. 
 | 🛠️ **Fix old videos** | Turn videos you already have into editing-ready copies in one click |
 | 📺 **Any quality** | From 144p up to 4K / 8K, as MP4, MKV or WEBM |
 | 🎧 **Audio only** | MP3 320k, M4A, OPUS, FLAC or WAV |
+| 🕓 **Download history** | Persistent history remembers every video & song across any folder — search, filter, play or reveal in Explorer |
+| 📂 **Smart save paths** | Separate default folders for **Video** and **Audio**, quick recent-folder chips, or **Always ask where to save** |
 | 📚 **Playlists** | A whole YouTube playlist or Spotify album in one click |
 | 🔐 **Private posts** | Optional sign-in (Firefox or a cookies.txt file) for private or age-restricted links |
 | ⚡ **Fast** | 3 downloads at once, anti-throttle downloading, smart retries, live speed and time left |
@@ -60,7 +62,7 @@ That's it — MLB YT is on your desktop, and **it updates itself** from now on. 
 2. **Open MLB YT** and press <kbd>Ctrl</kbd>+<kbd>V</kbd>. It loads by itself
 3. Pick **Video** or **Audio** and a quality, then hit **Download** ⬇️
 
-📁 Files go to **Downloads → MLB YT**. You can change the folder in ⚙️ **Settings**.
+📁 Files go to **Downloads → MLB YT** by default — or set separate **Video** and **Audio** folders, toggle **Always ask where to save**, and customize filename formats in ⚙️ **Settings**.
 
 ---
 
